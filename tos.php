@@ -11,6 +11,7 @@
     <h2>TLDR:</h2>
     <ul>
         <li>Don't post copyrighted content, adult content, viruses, etc.</li>
+        <li>No generative AI.</li>
         <li>Don't try to circumvent site limitations</li>
         <li>Anything deemed unacceptable may be removed without warning.</li>
         <li>There are no warnings for when these terms are updated. Please check back regularly.</li>
@@ -18,7 +19,7 @@
 
     <br>
     <br>
-    <p>Effective Date: October 11th, 2026</p>
+    <p>Effective Date: November 21st, 2026</p>
     <br>
     <h2>Table of Contents</h2>
     <ol>
@@ -101,6 +102,7 @@
                     <li>Threatens or incites violence towards any individual or group.</li>
                     <li>Is off topic, or interacts with platform features that disrupts the experience of other users.</li>
                 </ul>
+
         <h3>4.2 Intellectual Property</h3>
             <p>We do not allow content on Pikifen Portal that: </p>
                 <ul>
@@ -109,6 +111,7 @@
                     <li>Impersonates any person or entity.</li>
                     <li>Violates the privacy of any third party.</li>
                 </ul>
+
         <h3>4.3 Spam and Inauthentic Activity</h3>
             <p>We do not allow content on Pikifen Portal that is: </p>
                 <ul>
@@ -118,23 +121,27 @@
                     <li>Phishing or attempted phishing</li>
                     <li>Using our servers for any form of automated bulk activity, to place undue burden on our servers, or to relay any form of unsolicited advertising through our server.</li>
                 </ul>
-        <h3>4.4 Site Safety</h3>
+
+        <h3>4.4 Artificial Intelligence</h3>
+            <p>We do not allow content on Pikifen Portal that contains output from an artificial intelligence or machine learning model.</p>
+
+        <h3>4.5 Site Safety</h3>
             <p>We do not allow content on Pikifen Portal that: </p>
                 <ul>
                     <li>directly supports attacks or campaigns that are causing technical harm</li>
                     <li>uses our servers to disrupt or to attempt to disrupt, or to gain or to attempt to gain unauthorized access to, any service, device, data, account or network.</li>
                 </ul>
             
-        <h3>4.5 Servage Usage Limits</h3>
+        <h3>4.6 Servage Usage Limits</h3>
             <p>You will not reproduce, duplicate, copy, sell, resell, or exploit any portion of the Service, use of the Service, or access to the Service without our express written permission.</p>
 
-        <h3>4.6 Excessive Bandwidth Use</h3>
+        <h3>4.7 Excessive Bandwidth Use</h3>
             <p>If we determine your bandwidth usage to be significantly excessive in reation to other Users of similar features, we reserve the right to suspend your Account, throttle your bandwidth consumption, or otherwise limit your activity until you can reduce your bandwidth consumption. We also reserve the right to delete User-Generated Content that we determine to be placing undue strain on our infrastructure.</p>
 
-        <h3>4.7 User Protection</h3>
+        <h3>4.8 User Protection</h3>
             <p>You must not engage in activity that significantly harms other users. We will interpret our policies and resolve disputes in favor of protecting users as a whole.</p>
 
-        <h3>4.8 Final Decision</h3>
+        <h3>4.9 Final Decision</h3>
             <p>We reserve the right to remove any your content at any time for any reason without providing warning.</p>
         
     <br>
@@ -151,10 +158,10 @@
             <p>You grant us and other Users the licenses in Sections 5.4-5.6. These licenses apply to Your Content. If Your Content already includes a license granting us the permissions we need, no additional license is required. You will not receive payment for these rights. These licenses end when you remove Your Content.</p>
 
         <h3>5.4 License Grant to Us</h3>
-            <p>You grant Pikifen Portal the right to store, host, archive, parse, display, and make copies of Your Content as necessary to provide, develop, and improve the Service. This license includes the right to do things like copy it to our database and make backups; show it to you and other Users; parse it into a search index or otherwise analyze it on our servers; share it with other Users; and perform it, in case Your Content is something like music or video. For the avoidance of doubt, use of Your Content to develop, train, and improve artificial intelligence and machine learning models and technologies of Pikifen Portal is NOT within the scope of this license.</p>
+            <p>You grant Pikifen Portal the right to store, host, archive, parse, display, and make copies of Your Content as necessary to provide, develop, and improve the Service. This license includes the right to do things like copy it to our database and make backups; show it to you and other Users; parse it into a search index or otherwise analyze it on our servers; share it with other Users; and perform it, in case Your Content is something like music or video. For the avoidance of doubt, use of Your Content to develop, train, and improve artificial intelligence and machine learning models is NOT within the scope of this license.</p>
 
         <h3>5.5 License Grant to Other Users</h3>
-            <p>Your Content that you post may be viewed by others. By making a pack public, you agree to allow others to view and save your packs.</p>
+            <p>Your Content that you post may be viewed by others. By making a pack public, you agree to allow others to view, save, and perform your packs.</p>
             <br>
             <p>By uploading a pack, you grant other Users a nonexclusive, worldwide license to use and display Your Content through the Service as permitted by Pikifen Portal's functionality. You may grant additional rights by including license.txt within a pack's download. If you post Content you did not create or own, you are responsible for ensuring it is licensed under terms that permit these uses.</p>
 

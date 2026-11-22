@@ -786,7 +786,7 @@ img {
 
 
 .tos-contents {
-	background: var(--search_gradient);
+	background:  linear-gradient(0deg, #47b95d 5%, #2b6c4c 95%, #1f4b43);
 	box-shadow: 0px 0px 4px #000000;
 	border-radius: var(--global_border_radius) var(--global_border_radius);
 	overflow: hidden;
