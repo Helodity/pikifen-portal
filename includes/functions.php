@@ -14,7 +14,11 @@ function move_up_directory(string $basepath, int $depth) {
 
 function version_to_int(string $version): int {
 	$versionDivided = explode('.', $version);
-				
+
+	while(count($versionDivided) < 3) {
+		$versionDivided[] = 0;
+	}
+
 	//Convert from M.m.r to MMmmrr
 	return 10000 * $versionDivided[0] + 100 * $versionDivided[1] + $versionDivided[2];
 }
