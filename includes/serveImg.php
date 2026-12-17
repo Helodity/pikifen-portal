@@ -38,7 +38,9 @@ switch ($outext) {
 $srcImgLocalUrl = $LOCAL_ROOT . $imgURL . '.' . $ext;
 
 $cacheDir = $LOCAL_ROOT . '/cache' . dirname($imgURL);
-mkdir($cacheDir, 0777, true);
+if(!file_exists($cacheDir)) {
+	mkdir($cacheDir, 0777, true);
+}
 
 $srcCacheLocalURL = $LOCAL_ROOT . '/cache' . $imgURL . '_thumb_' . $imgSize . '_' . $outQuality . '.' . $outext;
 
