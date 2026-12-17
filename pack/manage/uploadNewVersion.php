@@ -191,14 +191,18 @@
 		if(mysqli_num_rows($result) != 0) {
 			throw new RuntimeException('You have already uploaded pack ' . int_to_version($packVersion) . ' for Pikifen ' . int_to_version($packEngineVersion) . '!');
 		}
-		$stmt = $conn->prepare("INSERT INTO pack_versions (pack_id, engine_version, pack_version) VALUES (?, ?, ?)");
-		$stmt->bind_param("iii", $packID, $packEngineVersion, $packVersion);
-		$stmt->execute();
-		
 		$target_dir = $LOCAL_ROOT . "/packs/" . $packID  . "/";
 	
 		//Upload the pack
-		rename($zipName, $target_dir . getPackFilename($packID, $packVersion, $packEngineVersion));
+		chmod($zipName, 0777);
+		if(rename($zipName, $target_dir . getPackFilename($packID, $packVersion, $packEngineVersion))) {
+			//Only insert into the database if moving was successful.
+			$stmt = $conn->prepare("INSERT INTO pack_versions (pack_id, engine_version, pack_version) VALUES (?, ?, ?)");
+			$stmt->bind_param("iii", $packID, $packEngineVersion, $packVersion);
+			$stmt->execute();
+		} else {
+			throw new RuntimeException('Internal Error #4. Contact a moderator.');
+		}
 		
 		//Clear the tmp directory
     	$it = new RecursiveDirectoryIterator($rootDir, RecursiveDirectoryIterator::SKIP_DOTS);
