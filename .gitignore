@@ -3,3 +3,4 @@ database_credentials.php
 packs/*
 tmp/*
 cache/*
+.htaccess
